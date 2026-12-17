@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-plugin-wallpaper-engine-about-notice",
+  "version": "1.5.4",
+  "canonicalId": "npm:dsh-plugin-wallpaper-engine-about-notice@1.5.4",
+  "originRepo": "elysia395/dsh-wallpaper-engine",
+  "sourceDigest": "sha256:227ae99b855aa0e1e8c7fcc59c06a3af83d882b91bf7186a424c6f73fbf22fcd",
+  "candidateDigest": "sha256:34077432ed1e90dac75e27e5fd7bf24597b19c22ee0143ef2fde683193a57283",
+  "updatedAt": "2026-12-17T14:53:10.918Z"
+}

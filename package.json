@@ -1,0 +1,55 @@
+{
+  "name": "agh-plugin-wallpaper-engine-about-notice",
+  "version": "1.5.4",
+  "description": "「关于与更新公告」宿主侧：仓库 star 数（只读、10 分钟缓存兜底）与联系方式/公告配图白名单。",
+  "icon": "./assets/icon.png",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "assets",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/elysia395/dsh-wallpaper-engine"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "id": "ext:agh-plugin-wallpaper-engine-about-notice/main",
+        "inject": [
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "关于与更新公告",
+          "summary": "仓库 star 数与联系方式/公告配图白名单。",
+          "description": "「关于」页签宿主侧：只读读取仓库 star 数（10 分钟内存 + 落盘缓存，取不到时回上一次的值并标 stale），并说明联系方式二维码与更新公告配图的白名单与静态直出契约。",
+          "locales": {
+            "zh-CN": {
+              "displayName": "关于与更新公告",
+              "summary": "仓库 star 数与联系方式/公告配图白名单。",
+              "description": "「关于」页签宿主侧：只读读取仓库 star 数（10 分钟内存 + 落盘缓存，取不到时回上一次的值并标 stale），并说明联系方式二维码与更新公告配图的白名单与静态直出契约。"
+            },
+            "en": {
+              "displayName": "About & Update Notice",
+              "summary": "Repo star count and the contact/notice image whitelist.",
+              "description": "About tab host half: read-only repo star count (10 minute memory plus on-disk cache, falling back to the last known value marked stale) and the whitelist contract for the bundled contact QR and update notice images."
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "skills"
+    ]
+  }
+}
